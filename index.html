@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GraphixEye India — Links &amp; Immersive Solutions</title>
+  <meta
+    name="description"
+    content="GraphixEye India — New Media &amp; Immersive Design Solutions. VR Tours, Industrial Digital Twins, AR Visualizers &amp; Interactive Installations."
+  />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="GraphixEye India — Links &amp; Immersive Solutions" />
+  <meta
+    property="og:description"
+    content="We Do As We Promise — Explore our VR, AR, Digital Twin &amp; New Media links."
+  />
+  <meta property="og:image" content="./assets/logos/icon-g-eye-color.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./assets/logos/icon-red-eye.svg" />
+  <link rel="alternate icon" type="image/png" href="./assets/logos/icon-g-eye-color.png" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Signature Crescent-Eye Watermark -->
+  <div class="watermark-layer" aria-hidden="true">
+    <img
+      src="./assets/graphics/watermark-eye-slate.svg"
+      alt=""
+      class="watermark-img watermark-dark"
+    />
+    <img
+      src="./assets/graphics/watermark-eye-red.svg"
+      alt=""
+      class="watermark-img watermark-light"
+    />
+  </div>
+
+  <!-- Top Utility Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a
+        id="topbar-website"
+        class="topbar-brand"
+        href="https://www.GraphixEyeSA.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="GraphixEye Official Website"
+      >
+        <img
+          src="./assets/logos/icon-red-eye.svg"
+          alt=""
+          class="topbar-eye"
+          width="20"
+          height="20"
+        />
+        <span id="topbar-website-text">www.GraphixEyeSA.com</span>
+      </a>
+
+      <div class="topbar-actions">
+        <button
+          id="share-btn"
+          type="button"
+          class="icon-btn"
+          aria-label="Share this page"
+          title="Copy link to share"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+          <span class="btn-label">Share</span>
+        </button>
+
+        <button
+          id="theme-toggle"
+          type="button"
+          class="icon-btn"
+          aria-label="Toggle color theme"
+          title="Switch between Navy Dark and Light theme"
+        >
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Centered Link Hub -->
+  <main class="container">
+    <!-- Profile Section -->
+    <section class="profile" aria-labelledby="brand-name">
+      <div class="logo-wrap">
+        <img
+          id="brand-logo"
+          src="./assets/logos/logo-white-red.svg"
+          alt="GraphixEye India Logo"
+          class="brand-logo"
+        />
+      </div>
+
+      <h1 id="brand-name" class="brand-name">GraphixEye India</h1>
+      <p id="brand-tagline" class="brand-tagline">New Media &amp; Immersive Design Solutions</p>
+      <p id="brand-bio" class="brand-bio">
+        B2B VR Tours, Industrial Digital Twins, AR Visualizers &amp; Interactive Spatial Installations.
+      </p>
+
+      <div class="slogan-pill" aria-label="Company Slogan">
+        <span class="slogan-dot" aria-hidden="true"></span>
+        <span id="brand-slogan">We Do As We Promise</span>
+      </div>
+
+      <!-- Social Icons Row -->
+      <nav id="socials-nav" class="socials-row" aria-label="Social Media Links"></nav>
+    </section>
+
+    <!-- Category Filter Pills (populated dynamically when >1 group) -->
+    <nav id="filter-bar" class="filter-bar" aria-label="Filter link categories"></nav>
+
+    <!-- Link Groups -->
+    <div id="links-container" class="links-container"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p class="footer-copy">
+        &copy; <span id="footer-year"></span> <span id="footer-brand">GraphixEye India</span>. <span id="footer-rights">All rights reserved.</span>
+      </p>
+    </footer>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">Link copied to clipboard</div>
+
+  <!-- Config & App Scripts -->
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
